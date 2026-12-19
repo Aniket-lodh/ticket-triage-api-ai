@@ -46,7 +46,7 @@ async def lifespan(app: FastAPI) -> AsyncIterator[None]:
 def create_app(settings: Settings | None = None) -> FastAPI:
     app_settings = settings or get_settings()
     app = FastAPI(
-        title="Ticket Triage API",
+        title="Policy-Grounded Ticket Triage API",
         version="0.1.0",
         lifespan=lifespan,
     )

@@ -1,7 +1,7 @@
 [project]
 name = "ticket-triage-api"
 version = "0.1.0"
-description = "FastAPI + pgvector support ticket triage API for an Applied AI portfolio project."
+description = "Policy-grounded ticket triage API (RAG): FastAPI, PostgreSQL/pgvector, Gemini embeddings and structured LLM classification with policy citations."
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [

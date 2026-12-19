@@ -1,4 +1,8 @@
-# Ticket Triage API
+# Policy-Grounded Ticket Triage API
+
+*RAG backend for support tickets — ingest policies, retrieve with pgvector, classify and reply with Gemini.*
+
+**Repository:** [github.com/Aniket-lodh/ticket-triage-api-ai](https://github.com/Aniket-lodh/ticket-triage-api-ai)
 
 **What you get:** A small **FastAPI** service that reads internal **policy documents**, and when a **support ticket** arrives it (1) finds the right policy passages, (2) asks **Google Gemini** to classify the ticket and draft a reply grounded in those passages, and (3) flags cases that should go to a human.
 
@@ -26,7 +30,7 @@
 **You need:** [uv](https://docs.astral.sh/uv/getting-started/installation/), [Docker](https://docs.docker.com/get-docker/), and a [Gemini API key](https://aistudio.google.com/apikey).
 
 ```bash
-cd ticket-triage-api-ai-engineer
+cd ticket-triage-api-ai
 uv sync
 cp .env.example .env
 # Edit .env and set GEMINI_API_KEY=...
