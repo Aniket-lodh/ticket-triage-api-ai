@@ -1,0 +1,26 @@
+[
+  {
+    "subject": "Duplicate charge on March invoice",
+    "body": "I was charged twice for invoice INV-8842 on my Pro plan. Please refund the duplicate $49 charge.",
+    "customer_id": "cust_1044",
+    "channel": "email"
+  },
+  {
+    "subject": "Cannot reset password",
+    "body": "The login page says my email is not found but I have been a customer for two years. I need access today.",
+    "customer_id": "cust_8821",
+    "channel": "chat"
+  },
+  {
+    "subject": "API returning 500 errors",
+    "body": "Our integration started failing this morning with HTTP 500 on POST /v1/events. This is urgent — our checkout is down.",
+    "customer_id": "cust_enterprise_12",
+    "channel": "email"
+  },
+  {
+    "subject": "Where is my hardware kit?",
+    "body": "Order #HW-3391 was supposed to ship last week. Tracking has not updated in 6 days.",
+    "customer_id": "cust_2201",
+    "channel": "email"
+  }
+]

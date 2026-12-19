@@ -1,0 +1,32 @@
+services:
+  db:
+    build:
+      context: .
+      dockerfile: Dockerfile.db
+    container_name: ticket-triage-db
+    environment:
+      POSTGRES_USER: ticket_triage
+      POSTGRES_PASSWORD: ticket_triage_dev
+      POSTGRES_DB: ticket_triage
+    ports:
+      - "5432:5432"
+    volumes:
+      - ticket_triage_pgdata:/var/lib/postgresql
+      - ./init.sql/init_pg.sql:/docker-entrypoint-initdb.d/init_pg.sql
+    command:
+      [
+        "postgres",
+        "-c",
+        "shared_preload_libraries=pg_cron",
+        "-c",
+        "cron.database_name=ticket_triage",
+      ]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ticket_triage -d ticket_triage"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+      start_period: 10s
+
+volumes:
+  ticket_triage_pgdata:
